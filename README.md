@@ -4,10 +4,7 @@ Aplicación web para administrar socios, materiales, ejemplares, préstamos y re
 
 ## Integrantes
 
-- FLORES FRANCO, ADRIANA MARIA
 - CCARHUAS FLORES, LISSANIA JUMARA
-- ROMERO ROMUCHO, DANILO VICTOR
-- SANCHEZ IRIGOYEN, JORGE NOE
 - SALAZAR CARTAGENA, JARED SAHIR
 - FLORES RIVERA, JULIO GUILLERMO
 
